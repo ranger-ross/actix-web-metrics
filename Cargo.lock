@@ -180,7 +180,7 @@ dependencies = [
  "futures-core",
  "insta",
  "log",
- "metrics",
+ "metrics 0.25.1",
  "metrics-exporter-prometheus",
  "metrics-util",
  "pin-project-lite",
@@ -1094,6 +1094,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "metrics"
+version = "0.25.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "eb1b882a87a42420c952fbb7173ff4fa5d380b51eb26c95bf77435811201db7a"
+dependencies = [
+ "portable-atomic",
+ "rapidhash",
+]
+
+[[package]]
 name = "metrics-exporter-prometheus"
 version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1107,7 +1117,7 @@ dependencies = [
  "hyper-util",
  "indexmap",
  "ipnet",
- "metrics",
+ "metrics 0.24.6",
  "metrics-util",
  "quanta",
  "rustls",
@@ -1127,7 +1137,7 @@ dependencies = [
  "crossbeam-utils",
  "hashbrown 0.16.1",
  "indexmap",
- "metrics",
+ "metrics 0.24.6",
  "ordered-float",
  "quanta",
  "radix_trie",
