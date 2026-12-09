@@ -19,9 +19,9 @@ futures-core = "0.3"
 pin-project-lite = "0.2"
 regex = "1.12"
 log = "0.4"
-metrics = "0.24"
+metrics = "0.25"
 
 [dev-dependencies]
-metrics-util = "0.20.0"
+metrics-util = "0.21.0"
 insta = { version = "1.46", features = ["filters"]}
-metrics-exporter-prometheus = "0.18.0"
+metrics-exporter-prometheus = "0.19.0"
